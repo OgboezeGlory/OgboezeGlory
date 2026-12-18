@@ -5,7 +5,7 @@
 <hr/>
 
 ## Chidimma Glory Ogboeze
-Penetration Tester & Data Analysis Enthusiast | Driven by Problem-Solving and Continuous Tech Advancement
+Data Analysis Enthusiast | Developer | Driven by Problem-Solving and Continuous Tech Advancement
 
 - Connect with me on [LinkedIn](https://www.linkedin.com/in/chidimmaogboeze/) and [X]()
   
