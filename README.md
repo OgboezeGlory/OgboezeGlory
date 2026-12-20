@@ -1,5 +1,7 @@
 
-<img width="2000" height="600" alt="Cover Image" src=""C:\Users\owner\Downloads\Data Analyst _Developer.png"" />
+<img width="2000" height="600" alt="Data Analyst _Developer (1)" src="https://github.com/user-attachments/assets/839728a0-6eef-4bb7-975e-9dfd2f493a81" />
+
+
 
 
 
@@ -8,7 +10,7 @@
 ## Chidimma Glory Ogboeze
 Data Analysis Enthusiast | Developer | Driven by Problem-Solving and Continuous Tech Advancement
 
-- Connect with me on [LinkedIn](https://www.linkedin.com/in/chidimmaogboeze/) and [X]()
+- Connect with me on [LinkedIn](https://www.linkedin.com/in/chidimmaogboeze/) and [X](https://x.com/OgboezeChidimma)
   
 
 
