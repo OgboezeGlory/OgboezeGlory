@@ -1,5 +1,6 @@
 
-<img width="2000" height="600" alt="Cover Image" src="https://github.com/user-attachments/assets/da205641-14b9-4f9c-8c30-d67173475c5d" />
+<img width="2000" height="600" alt="Cover Image" src=""C:\Users\owner\Downloads\Data Analyst _Developer.png"" />
+
 
 
 <hr/>
